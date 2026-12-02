@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Лабораторная работа №5 — JavaScript</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Лабораторная работа №5: JavaScript</h1>
+
+    <!-- ЗАДАНИЕ 1:  -->
+    <section class="task">
+      <h2>Задание 1. Счетчик кликов</h2>
+      <p>Нажмите на кнопку — счетчик увеличится.</p>
+      <div class="counter-wrapper">
+        <button id="counter-btn" class="btn">Нажми меня</button>
+        <span id="counter-value" class="counter">0</span>
+      </div>
+    </section>
+
+    <!-- ЗАДАНИЕ 2: -->
+    <section class="task">
+      <h2>Задание 2. Фильтрация списка</h2>
+      <p>Введите название фрукта — список отфильтруется.</p>
+      <input type="text" id="filter" placeholder="Поиск фрукта..." />
+      <ul id="fruit-list">
+        <li>Яблоко</li>
+        <li>Банан</li>
+        <li>Апельсин</li>
+        <li>Груша</li>
+      </ul>
+    </section>
+
+    <!-- ЗАДАНИЕ 3:-->
+    <section class="task">
+      <h2>Задание 3. Динамическая карточка товара</h2>
+      <p>Нажмите «Добавить товар» — создастся новая карточка.</p>
+      <button id="add-product-btn" class="btn">Добавить товар</button>
+      <div id="products" class="products-grid"></div>
+    </section>
+
+    <!-- ===== ЗАДАНИЕ 4: Список задач ===== -->
+    <section class="task">
+      <h2>Задание 4. Список задач (To-Do)</h2>
+      <p>
+        Введите задачу и нажмите «Добавить». Удалить можно кликом по кнопке.
+      </p>
+      <div class="todo-input-wrapper">
+        <input type="text" id="task-input" placeholder="Новая задача..." />
+        <button id="add-task-btn" class="btn">Добавить</button>
+      </div>
+      <ul id="todo-list"></ul>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

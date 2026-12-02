@@ -1,0 +1,194 @@
+/* === Базовые стили === */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: #f5f5f7;
+  color: #121212;
+  padding: 40px 20px;
+  line-height: 1.5;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 36px;
+}
+
+h2 {
+  margin-bottom: 12px;
+  font-size: 24px;
+}
+
+.task {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 30px;
+  margin-bottom: 30px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.task p {
+  margin-bottom: 20px;
+  color: #666;
+}
+
+/* === Кнопки === */
+.btn {
+  background: #000000;
+  color: #ffffff;
+  border: none;
+  border-radius: 45px;
+  padding: 10px 24px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #333333;
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn--danger {
+  background: #ff4444;
+  padding: 6px 14px;
+  font-size: 14px;
+}
+
+.btn--danger:hover {
+  background: #cc0000;
+}
+
+/* === Задание 1: Счетчик === */
+.counter-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.counter {
+  font-size: 48px;
+  font-weight: 700;
+  color: #000000;
+}
+
+/* === Задание 2: Фильтрация === */
+#filter {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-bottom: 16px;
+  font-family: inherit;
+}
+
+#filter:focus {
+  outline: 2px solid #000000;
+  outline-offset: 2px;
+}
+
+#fruit-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#fruit-list li {
+  padding: 12px 16px;
+  background: #f2f2f7;
+  border-radius: 8px;
+  font-size: 18px;
+  transition: opacity 0.3s ease;
+}
+
+#fruit-list li.hidden {
+  display: none;
+}
+
+/* === Задание 3: Карточки товаров === */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.product-card {
+  background: #f2f2f7;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.product-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.product-card h3 {
+  font-size: 18px;
+}
+
+.product-card p {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000000;
+  margin: 0;
+}
+
+/* === Задание 4: To-Do === */
+.todo-input-wrapper {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+#task-input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+#task-input:focus {
+  outline: 2px solid #000000;
+  outline-offset: 2px;
+}
+
+#todo-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#todo-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: #f2f2f7;
+  border-radius: 8px;
+  font-size: 16px;
+}
